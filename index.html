@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber Premium | Estilo e Tradição</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container container">
+          
+          <div class="logo">
+            <img src="./Src/ChatGPT Image 29 de jan. de 2026, 15_27_36.png" alt="Logo">
+          </div>
+      
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+      
+          <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </div>
+      
+        </div>
+      </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content animate__animated animate__fadeInUp">
+            <span class="badge">A MELHOR DA CIDADE</span>
+            <h1>ESTILO É <br><span class="highlight">LIBERDADE</span></h1>
+            <p>Mais que um corte, uma experiência de auto-estima. <br> Reserve seu horário na barbearia mais conceituada.</p>
+            <div class="hero-btns">
+                <a href="#calculadora" class="btn-gold">MONTE SEU PACOTE</a>
+                <a href="#servicos" class="btn-outline">VER PREÇOS</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="about">
+        <div class="container flex">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=600" alt="Barbeiro trabalhando">
+                <div class="exp-box">
+                    <h2>15+</h2>
+                    <p>Anos de Experiência</p>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2>Cuidando do seu visual <br><span>Desde 2010</span></h2>
+                <p>Nossa missão é proporcionar um ambiente onde o homem moderno possa relaxar e sair com sua melhor versão. Utilizamos técnicas clássicas aliadas às tendências internacionais.</p>
+                <ul class="features">
+                    <li><i class="fas fa-check-circle"></i> Toalhas Quentes</li>
+                    <li><i class="fas fa-check-circle"></i> Cerveja Gelada Cortesia</li>
+                    <li><i class="fas fa-check-circle"></i> Especialistas em Visagismo</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="services">
+        <div class="container text-center">
+            <h2 class="section-title">NOSSOS SERVIÇOS</h2>
+            <p class="section-subtitle">Escolha o que você precisa hoje</p>
+
+            <div class="calculator-wrapper" id="calculadora">
+                <div class="services-grid">
+                    <div class="card-service" onclick="selectService(this, 'Corte Social', 45)">
+                        <div class="card-icon"><i class="fas fa-cut"></i></div>
+                        <h3>Corte Social</h3>
+                        <p>Tesoura ou máquina, você escolhe.</p>
+                        <span class="price">R$ 45,00</span>
+                    </div>
+                    <div class="card-service" onclick="selectService(this, 'Barba de Respeito', 35)">
+                        <div class="card-icon"><i class="fas fa-beard"></i></div>
+                        <h3>Barba Completa</h3>
+                        <p>Desenho, hidratação e toalha quente.</p>
+                        <span class="price">R$ 35,00</span>
+                    </div>
+                    <div class="card-service" onclick="selectService(this, 'Combo Premium', 75)">
+                        <div class="card-icon"><i class="fas fa-crown"></i></div>
+                        <h3>Combo Premium</h3>
+                        <p>Corte + Barba + Sobrancelha.</p>
+                        <span class="price">R$ 75,00</span>
+                    </div>
+                    <div class="card-service" onclick="selectService(this, 'Pigmentação', 30)">
+                        <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+                        <h3>Pigmentação</h3>
+                        <p>Destaque seu corte e esconda falhas.</p>
+                        <span class="price">R$ 30,00</span>
+                    </div>
+                    <div class="card-service" onclick="selectService(this, 'Platinado', 120)">
+                        <div class="card-icon"><i class="fas fa-bolt"></i></div>
+                        <h3>Platinado</h3>
+                        <p>O famoso nevou com segurança.</p>
+                        <span class="price">R$ 120,00</span>
+                    </div>
+                    <div class="card-service" onclick="selectService(this, 'Limpeza de Pele', 40)">
+                        <div class="card-icon"><i class="fas fa-spa"></i></div>
+                        <h3>Limpeza de Pele</h3>
+                        <p>Remoção de cravos e impurezas.</p>
+                        <span class="price">R$ 40,00</span>
+                    </div>
+                </div>
+
+                <div class="budget-panel">
+                    <div class="budget-info">
+                        <p>Serviços Selecionados: <span id="count">0</span></p>
+                        <h3>Total: <span id="total-price">R$ 0,00</span></h3>
+                    </div>
+                    <button class="btn-whatsapp" onclick="checkout()">
+                        <i class="fab fa-whatsapp"></i> AGENDAR AGORA
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+    <div class="gallery-grid">
+        <div class="g-item">
+            <img src="https://images.unsplash.com/photo-1590540179852-2110a54f813a?q=80&w=800" alt="Corte Buzz Cut Fade">
+        </div>
+        <div class="g-item">
+            <img src="https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Corte Side Part">
+        </div>
+        <div class="g-item">
+            <img src="https://images.pexels.com/photos/2065203/pexels-photo-2065203.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Corte Moderno">
+        </div>
+        <div class="g-item">
+            <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?q=80&w=800" alt="Corte Curto Masculino">
+        </div>
+        
+        <div class="g-item">
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=800" alt="Corte Clássico Barber">
+        </div>
+        <div class="g-item">
+            <img src="https://images.pexels.com/photos/1570806/pexels-photo-1570806.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Undercut Estiloso">
+        </div>
+        <div class="g-item">
+            <img src="https://images.unsplash.com/photo-1517677129300-07b130802f46?q=80&w=800" alt="Penteado Pompadour">
+        </div>
+        <div class="g-item">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=800" alt="Low Fade Masculino">
+        </div>
+    </div>
+</section>
+
+    <section class="testimonials">
+        <div class="container text-center">
+            <h2>O QUE DIZEM NOSSOS CLIENTES</h2>
+            <div class="testimonial-grid">
+                <div class="t-card">
+                    <p>"Melhor ambiente da cidade. O corte é impecável e o atendimento nota 10."</p>
+                    <h4>- Marcos Silva</h4>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="t-card">
+                    <p>"A calculadora do site facilita muito. Já chego sabendo o que vou gastar."</p>
+                    <h4>- Ricardo Oliveira</h4>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+
+        <div class="social-sidebar">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+        <div class="container footer-content">
+            <div class="footer-info">
+                <img src="./Src/ChatGPT Image 29 de jan. de 2026, 15_27_36.png" alt="Logo">
+                <p>Rua dos Barbeiros, 123 - Centro<br>São Paulo - SP</p>
+            </div>
+            <div class="footer-hours">
+                <h4>HORÁRIOS</h4>
+                <p>Seg - Sex: 09h às 20h</p>
+                <p>Sábado: 08h às 18h</p>
+            </div>
+            <div class="footer-links">
+                <h4>LINKS</h4>
+                <a href="#home">Home</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Suporte</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Barber Premium - Desenvolvido para Vencer.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
